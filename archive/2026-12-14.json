@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-12-14T03:39:59.558332+00:00",
+  "generated_at": "2026-12-14T03:45:39.844288+00:00",
   "spots": {
     "pantin": {
       "lat": 43.6413,
@@ -8,7 +8,7 @@
       "waves": {
         "latitude": 43.7,
         "longitude": -8.1,
-        "generationtime_ms": 0.9950399398803711,
+        "generationtime_ms": 0.6625652313232422,
         "utc_offset_seconds": 3600,
         "timezone": "Europe/Madrid",
         "timezone_abbreviation": "GMT+1",
@@ -8400,7 +8400,7 @@
       "wind": {
         "latitude": 43.638607,
         "longitude": -8.090024,
-        "generationtime_ms": 3.107428550720215,
+        "generationtime_ms": 0.7926225662231445,
         "utc_offset_seconds": 3600,
         "timezone": "Europe/Madrid",
         "timezone_abbreviation": "GMT+1",
@@ -10342,7 +10342,7 @@
       "waves": {
         "latitude": 43.5,
         "longitude": -8.4,
-        "generationtime_ms": 0.8813142776489258,
+        "generationtime_ms": 0.8714199066162109,
         "utc_offset_seconds": 3600,
         "timezone": "Europe/Madrid",
         "timezone_abbreviation": "GMT+1",
@@ -18734,7 +18734,7 @@
       "wind": {
         "latitude": 43.461784,
         "longitude": -8.306164,
-        "generationtime_ms": 0.23603439331054688,
+        "generationtime_ms": 0.706791877746582,
         "utc_offset_seconds": 3600,
         "timezone": "Europe/Madrid",
         "timezone_abbreviation": "GMT+1",
@@ -20676,7 +20676,7 @@
       "waves": {
         "latitude": 43.35,
         "longitude": -8.8,
-        "generationtime_ms": 0.6793737411499023,
+        "generationtime_ms": 1.2769699096679688,
         "utc_offset_seconds": 3600,
         "timezone": "Europe/Madrid",
         "timezone_abbreviation": "GMT+1",
@@ -29068,7 +29068,7 @@
       "wind": {
         "latitude": 43.288017,
         "longitude": -8.830249,
-        "generationtime_ms": 0.21839141845703125,
+        "generationtime_ms": 0.4947185516357422,
         "utc_offset_seconds": 3600,
         "timezone": "Europe/Madrid",
         "timezone_abbreviation": "GMT+1",
@@ -31010,7 +31010,7 @@
       "waves": {
         "latitude": 43.4,
         "longitude": -8.4,
-        "generationtime_ms": 0.9446144104003906,
+        "generationtime_ms": 0.8960962295532227,
         "utc_offset_seconds": 3600,
         "timezone": "Europe/Madrid",
         "timezone_abbreviation": "GMT+1",
@@ -39402,7 +39402,7 @@
       "wind": {
         "latitude": 43.319912,
         "longitude": -8.346158,
-        "generationtime_ms": 0.31685829162597656,
+        "generationtime_ms": 0.48613548278808594,
         "utc_offset_seconds": 3600,
         "timezone": "Europe/Madrid",
         "timezone_abbreviation": "GMT+1",
@@ -41344,7 +41344,7 @@
       "waves": {
         "latitude": 43.35,
         "longitude": -8.6,
-        "generationtime_ms": 0.887751579284668,
+        "generationtime_ms": 0.6026029586791992,
         "utc_offset_seconds": 3600,
         "timezone": "Europe/Madrid",
         "timezone_abbreviation": "GMT+1",
@@ -49736,7 +49736,7 @@
       "wind": {
         "latitude": 43.30419,
         "longitude": -8.588271,
-        "generationtime_ms": 0.20933151245117188,
+        "generationtime_ms": 0.7804632186889648,
         "utc_offset_seconds": 3600,
         "timezone": "Europe/Madrid",
         "timezone_abbreviation": "GMT+1",
@@ -51678,7 +51678,7 @@
       "waves": {
         "latitude": 42.8,
         "longitude": -9.2,
-        "generationtime_ms": 0.8023977279663086,
+        "generationtime_ms": 0.9055137634277344,
         "utc_offset_seconds": 3600,
         "timezone": "Europe/Madrid",
         "timezone_abbreviation": "GMT+1",
@@ -60070,7 +60070,7 @@
       "wind": {
         "latitude": 42.778625,
         "longitude": -9.103472,
-        "generationtime_ms": 0.3581047058105469,
+        "generationtime_ms": 0.396728515625,
         "utc_offset_seconds": 3600,
         "timezone": "Europe/Madrid",
         "timezone_abbreviation": "GMT+1",
@@ -62012,7 +62012,7 @@
       "waves": {
         "latitude": 43.65,
         "longitude": -7.6,
-        "generationtime_ms": 1.554727554321289,
+        "generationtime_ms": 0.8202791213989258,
         "utc_offset_seconds": 3600,
         "timezone": "Europe/Madrid",
         "timezone_abbreviation": "GMT+1",
@@ -70404,7 +70404,7 @@
       "wind": {
         "latitude": 43.66788,
         "longitude": -7.602315,
-        "generationtime_ms": 0.2307891845703125,
+        "generationtime_ms": 0.9584426879882812,
         "utc_offset_seconds": 3600,
         "timezone": "Europe/Madrid",
         "timezone_abbreviation": "GMT+1",
@@ -72346,7 +72346,7 @@
       "waves": {
         "latitude": 43.05,
         "longitude": -9.3,
-        "generationtime_ms": 0.7349252700805664,
+        "generationtime_ms": 0.8584260940551758,
         "utc_offset_seconds": 3600,
         "timezone": "Europe/Madrid",
         "timezone_abbreviation": "GMT+1",
@@ -80738,7 +80738,7 @@
       "wind": {
         "latitude": 43.016632,
         "longitude": -9.20807,
-        "generationtime_ms": 0.22220611572265625,
+        "generationtime_ms": 0.6746053695678711,
         "utc_offset_seconds": 3600,
         "timezone": "Europe/Madrid",
         "timezone_abbreviation": "GMT+1",
@@ -82680,7 +82680,7 @@
       "waves": {
         "latitude": 43.8,
         "longitude": -7.7,
-        "generationtime_ms": 0.8503198623657227,
+        "generationtime_ms": 0.8914470672607422,
         "utc_offset_seconds": 3600,
         "timezone": "Europe/Madrid",
         "timezone_abbreviation": "GMT+1",
@@ -91072,7 +91072,7 @@
       "wind": {
         "latitude": 43.745167,
         "longitude": -7.67605,
-        "generationtime_ms": 0.23996829986572266,
+        "generationtime_ms": 0.3974437713623047,
         "utc_offset_seconds": 3600,
         "timezone": "Europe/Madrid",
         "timezone_abbreviation": "GMT+1",
